@@ -87,11 +87,19 @@ export default class AmiTopNavApplicationCustomizer
       })
       .join('');
         
-
+/*
+<div class="${styles.logoWrap}">
+          <img class="${styles.logo}" src="${this._escapeHtml(logoUrl)}" alt="לוגו האתר" />
+        </div>
+*/
     this._topPlaceholder.domElement.innerHTML = `
       <header class="${styles.amiTopNav}" data-ami-top-banner="true" dir="rtl">
         <div class="${styles.logoWrap}">
-          <img class="${styles.logo}" src="${this._escapeHtml(logoUrl)}" alt="לוגו האתר" />
+          <a href="${this._escapeHtml(this.context.pageContext.web.absoluteUrl)}"
+            aria-label="מעבר לדף הבית"
+            style="display: flex; cursor: pointer;">
+            <img class="${styles.logo}" src="${this._escapeHtml(logoUrl)}" alt="לוגו האתר" />
+          </a>
         </div>
 
         <nav class="${styles.navLinks}" aria-label="ניווט ראשי">

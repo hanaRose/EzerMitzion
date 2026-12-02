@@ -29,3 +29,8 @@
     width: 100%;
   }
 }
+@media (min-width: 1501px) and (max-width: 1600px) {
+  .wrapper {
+    gap: 4%;
+  }
+}
